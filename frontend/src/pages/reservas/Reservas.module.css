@@ -1,0 +1,16 @@
+.kitResult { display: flex; flex-direction: column; gap: 16px; }
+
+.kitBlock {
+  padding: 16px;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+}
+
+.kitBlock h3 { font-size: 14px; color: var(--color-primary); margin-bottom: 6px; }
+.kitDesc { font-size: 13px; margin-bottom: 8px; }
+
+.kitList { padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.kitList li { font-size: 13px; }
+.motivo { color: var(--color-text); font-style: italic; }
+.obs { font-size: 12px; color: var(--color-text); margin-top: 8px; font-style: italic; }

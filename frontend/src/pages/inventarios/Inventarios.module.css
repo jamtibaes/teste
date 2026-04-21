@@ -1,0 +1,7 @@
+.rfidPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rfidPanel p { font-size: 13px; color: var(--color-text); }

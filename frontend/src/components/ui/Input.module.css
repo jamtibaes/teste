@@ -1,0 +1,26 @@
+.field { display: flex; flex-direction: column; gap: 4px; }
+
+.label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-title);
+}
+
+.input {
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  color: var(--color-title);
+  transition: border-color .15s;
+  width: 100%;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.err { border-color: var(--color-danger); }
+
+.errorMsg { font-size: 11px; color: var(--color-danger); }
