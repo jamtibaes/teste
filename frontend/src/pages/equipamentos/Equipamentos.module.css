@@ -1,0 +1,51 @@
+.page { max-width: 1200px; }
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.filterNote { font-size: 12px; color: var(--color-primary); margin-top: 4px; }
+
+.actions { display: flex; gap: 8px; align-items: center; }
+
+.toolbar {
+  margin-bottom: 16px;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  max-width: 320px;
+  color: var(--color-text);
+}
+
+.searchBox input {
+  border: none;
+  outline: none;
+  flex: 1;
+  color: var(--color-title);
+}
+
+.form { display: flex; flex-direction: column; gap: 12px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field label { font-size: 12px; font-weight: 500; color: var(--color-title); }
+.field select, .field textarea {
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--color-title);
+}
+
+.formActions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 8px; }
